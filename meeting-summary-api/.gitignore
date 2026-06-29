@@ -1,0 +1,15 @@
+# Maven target directory
+target/
+
+# IDE files
+.settings/
+.classpath
+.project
+.factorypath
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Log files
+*.log

@@ -1,0 +1,35 @@
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# OS-specific files
+Desktop.ini
+ehthumbs.db
+
+# Maven build artifacts
+meeting-summary-api/target/
+meeting-summary-api/bin/
+meeting-summary-api/*.log
+meeting-summary-api/.settings/
+meeting-summary-api/.classpath
+meeting-summary-api/.project
+meeting-summary-api/.factorypath
+
+# Node build artifacts & dependencies
+meeting-summary-ui/node_modules/
+meeting-summary-ui/dist/
+meeting-summary-ui/dist-ssr/
+meeting-summary-ui/*.local
+meeting-summary-ui/*.log
+meeting-summary-ui/npm-debug.log*
+meeting-summary-ui/yarn-debug.log*
+meeting-summary-ui/yarn-error.log*
+meeting-summary-ui/pnpm-debug.log*
+meeting-summary-ui/lerna-debug.log*
